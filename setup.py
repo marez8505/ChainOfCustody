@@ -28,7 +28,7 @@ setup(
         "chainofcustody": ["form_templates/*.html"],
     },
     install_requires=[
-        "jinja2>=3.1.0",
+        "jinja2>=3.1.6",
     ],
     extras_require={
         "dev": [
